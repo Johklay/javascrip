@@ -1,5 +1,7 @@
-function somar(preco:number, quantidade: number) {
-  return preco + quantidade
-}
+let nome: string = "John"
+let idade: number = 90
+let imortal: boolean = true
 
-console.log(somar(50, 3))
+console.log(nome);
+console.log(idade);
+console.log(imortal);
